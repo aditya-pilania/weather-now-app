@@ -1,5 +1,5 @@
 ---
-title: 🌦️ Weather Now App
+🌦️ Weather Now App
 ---
 
 A simple and responsive React application that lets users search for
@@ -86,3 +86,4 @@ modify, and distribute it.
 # ✨ Author
 
 Developed by Aditya Pilania 👨‍💻
+
